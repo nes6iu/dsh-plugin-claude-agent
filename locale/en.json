@@ -1,0 +1,25 @@
+{
+  "meta": {
+    "title": "Claude Code",
+    "description": "Runs DeepSeek Harness sessions exclusively on @anthropic-ai/claude-agent-sdk (Native Direct) with real full Claude model identity, 2 built-in providers (DeepSeek Official & OpenCode Go), unlimited independent custom providers, 1M Context, and native Plan Mode.",
+    "detail": "README.md"
+  },
+  "plugin": {
+    "displayName": "Claude Code",
+    "description": "Runs DeepSeek Harness sessions exclusively on @anthropic-ai/claude-agent-sdk (Native Direct) with real Claude model identity, 2 built-in + multi-custom providers, 1M Context, and per-session credential isolation."
+  },
+  "preset": {
+    "name": "Claude Code",
+    "description": "Powered by Claude Agent SDK with native Plan Mode, full Slash Commands, and per-provider routing."
+  },
+  "ui": {
+    "modelControlledByClaude": "Managed by Claude Code",
+    "providerSelectLabel": "Provider & Model",
+    "settingsTitle": "Claude Code",
+    "capabilitiesTitle": "Claude Code Capabilities",
+    "statusIdle": "Idle",
+    "statusRunning": "Running",
+    "statusWaitingInput": "Waiting for input",
+    "statusInterrupted": "Interrupted"
+  }
+}

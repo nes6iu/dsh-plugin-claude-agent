@@ -1,0 +1,29 @@
+# Dependencies
+node_modules/
+.pnpm-store/
+
+# Build outputs & packages
+lib/
+dist/
+coverage/
+*.tgz
+*.tsbuildinfo
+
+# Runtime & local state
+.relay-claude-data/
+.tmp/
+.cache/
+*.log
+.DS_Store
+
+# Secrets & local env
+.env
+.env.*
+!.env.example
+.credentials.yaml
+*.pem
+*.key
+
+# IDE
+.vscode/
+.idea/

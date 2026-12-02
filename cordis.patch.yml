@@ -1,0 +1,34 @@
+# DSH bundle patch for dsh-plugin-claude-agent (DSH >= 0.2.3-alpha.3)
+# - Disables root agent-loop and ui-model-selection cleanly
+# - Suppresses automatic native DeepSeek credential onboarding modal via
+#   `ui-settings-models` config (`credentialOnboarding: false`)
+# - Sets agent-preset-registry default to claude-agent without touching
+#   plugin-manager / app-boot so plugin management and uninstall remain intact.
+- id: agent-loop
+  disabled: true
+
+- id: ui-model-selection
+  disabled: true
+
+- id: ui-settings-models
+  config:
+    credentialOnboarding: false
+
+- id: agent-preset-registry
+  config:
+    default: claude-agent
+
+- insert:
+    - id: preset-claude-agent
+      name: '@deepseek-ai/dsh-agent-preset'
+      config:
+        id: claude-agent
+        name: Claude Code
+        description: Powered by Claude Agent SDK with DeepSeek Official, OpenCode Go, custom providers, and native Plan Mode.
+        order: 25
+        plugins: []
+
+    - id: claude-agent-plugin
+      name: dsh-plugin-claude-agent
+      config:
+        routingMode: claude-only

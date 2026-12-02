@@ -1,0 +1,25 @@
+{
+  "meta": {
+    "title": "Claude Code",
+    "description": "在 DeepSeek Harness 中以 Claude Agent SDK 作为唯一 Agent Runtime（纯直连 Native Direct）运行会话，保留真实完整 Claude 模型身份，支持 DeepSeek 官方、OpenCode Go 两个内置 Provider 及多自定义 Provider 独立管理、1M Context 与原生 Plan Mode。",
+    "detail": "README.zh.md"
+  },
+  "plugin": {
+    "displayName": "Claude Code",
+    "description": "在 DeepSeek Harness 中以 Claude Agent SDK 作为唯一 Agent Runtime 运行会话，完整保留 Claude 模型身份并支持 DeepSeek 官方、OpenCode Go 与多自定义 Provider 隔离管理。"
+  },
+  "preset": {
+    "name": "Claude Code",
+    "description": "由 Claude Agent SDK 驱动，支持真实 Claude 模型身份、手动 modelOverrides、1M Context 与原生 Plan Mode。"
+  },
+  "ui": {
+    "modelControlledByClaude": "由 Claude Code 内核托管",
+    "providerSelectLabel": "供应商与模型",
+    "settingsTitle": "Claude Code",
+    "capabilitiesTitle": "Claude Code 功能",
+    "statusIdle": "待命",
+    "statusRunning": "执行中",
+    "statusWaitingInput": "等待用户输入",
+    "statusInterrupted": "已中断"
+  }
+}
